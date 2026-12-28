@@ -1,70 +1,70 @@
- # Report: NoSQL & Types of DBMS
+  Report: NoSQL & Types of DBMS
 
-## 1. What is NoSQL, and Why Did It Appear?
+ 1. What is NoSQL, and Why Did It Appear?
 
-**NoSQL** stands for "Not Only SQL." It refers to a category of database management systems that store and manage data without relying exclusively on the traditional relational table structure.
+NoSQL stands for "Not Only SQL." It refers to a category of database management systems that store and manage data without relying exclusively on the traditional relational table structure.
 
 NoSQL databases appeared to address the challenges of modern applications, websites, and social media platforms, which generate huge amounts of data.
 
 The main reasons for the appearance of NoSQL include:
 
-- **Big Data:** The need to store and process massive amounts of data.
-- **Scalability:** The ability to handle increasing numbers of users and requests.
-- **Flexibility:** The ability to store different types of data without requiring a fixed structure.
-- **High Performance:** Providing efficient data access for certain large-scale applications.
+- Big Data: The need to store and process massive amounts of data.
+- Scalability: The ability to handle increasing numbers of users and requests.
+- Flexibility: The ability to store different types of data without requiring a fixed structure.
+- High Performance: Providing efficient data access for certain large-scale applications.
 
 Examples of NoSQL databases include MongoDB, Cassandra, Redis, and Neo4j.
 
-## 2. Main Types of DBMS
+ 2. Main Types of DBMS
 
 Database Management Systems (DBMS) can be classified into several types based on how they organize and store data.
 
-### 1. Hierarchical DBMS
+ 1. Hierarchical DBMS
 - Organizes data in a tree-like structure.
 - Each child record has only one parent.
 - Data is connected through parent-child relationships.
 - Example: IBM Information Management System (IMS).
 
-### 2. Network DBMS
+ 2. Network DBMS
 - Organizes data using a network structure.
 - A record can have multiple parent and child records.
 - Supports many-to-many relationships.
 - Example: Integrated Data Store (IDS).
 
-### 3. Relational DBMS (RDBMS)
+ 3. Relational DBMS (RDBMS)
 - Stores data in tables consisting of rows and columns.
 - Uses primary keys and foreign keys to connect tables.
 - Uses SQL (Structured Query Language) to manage and retrieve data.
 - Examples: MySQL, PostgreSQL, and Oracle Database.
 
-### 4. Object-Oriented DBMS
+4. Object-Oriented DBMS
 - Stores data as objects, similar to object-oriented programming.
 - Supports concepts such as classes, objects, and inheritance.
 - Useful for applications that work with complex data.
 - Example: ObjectDB.
 
-### 5. NoSQL DBMS
+5. NoSQL DBMS
 - Stores data using flexible structures rather than only relational tables.
 - Designed to handle different types of data, including structured, semi-structured, and unstructured data.
 - Includes four main categories:
 
-**A. Document Databases**
+A. Document Databases
 - Store data in documents, often using JSON-like formats.
 - Example: MongoDB.
 
-**B. Key-Value Databases**
+B. Key-Value Databases**
 - Store data as key-value pairs.
 - Example: Redis.
 
-**C. Column-Family Databases**
+C. Column-Family Databases**
 - Organize data into column families.
 - Example: Apache Cassandra.
 
-**D. Graph Databases**
+D. Graph Databases**
 - Store data as nodes and relationships.
 - Example: Neo4j.
 
-## 3. Conclusion
+ 3. Conclusion
 
 Database Management Systems play an important role in storing, organizing, and managing data. Different types of DBMS use different structures and methods to handle data according to application requirements.
 
